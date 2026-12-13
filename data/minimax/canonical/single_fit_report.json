@@ -1,0 +1,74 @@
+{
+  "mode": "single",
+  "samples": 4959,
+  "weighting": "equal weight per canonical state; no n balancing",
+  "rank": 10,
+  "least_squares": {
+    "weights": [
+      1.890861073780022,
+      1.3183898417423734e-16,
+      -0.0785714176467507,
+      0.02992566906166468,
+      0.05153731566696179,
+      -0.22835663768948028,
+      -0.06364613490018235,
+      -0.12433967860780332,
+      0.048421708653956716,
+      -0.061818898687275164,
+      -0.11760414394793267,
+      -0.013397190033283213
+    ],
+    "rounded_mse": 0.4416212946158496,
+    "rounded_mae": 0.3912079048195197,
+    "rounded_exact_rate": 0.6289574510990109,
+    "continuous_rmse": 0.5763473030264562,
+    "continuous_r2": 0.43320275261743757,
+    "rounded_r2": 0.2464549722532885
+  },
+  "rounded_tuned": {
+    "objective": "mean_squared_error(floor(Xw+0.5), V); equal weight per input state",
+    "weights": [
+      1.890861073780022,
+      1.3183898417423734e-16,
+      -0.0810714176467507,
+      0.02992566906166468,
+      0.06653731566696179,
+      -0.2569012174006653,
+      -0.06864613490018236,
+      -0.1274646786078033,
+      0.06842170865395672,
+      -0.07306889868727516,
+      -0.11760414394793267,
+      -0.013397190033283213
+    ],
+    "passes": 27,
+    "rounded_mse": 0.41399475700746086,
+    "rounded_mae": 0.38092357330106846,
+    "rounded_exact_rate": 0.632183908045976,
+    "continuous_rmse": 0.5803818324131762,
+    "continuous_r2": 0.42523962346146515,
+    "rounded_r2": 0.2935945470484024
+  },
+  "features": [
+    "constant",
+    "R",
+    "D",
+    "P",
+    "U",
+    "caseDxDx",
+    "caseDxPxy",
+    "casePxyDxDy",
+    "caseDxPxyPy",
+    "casePxyPxy",
+    "casePxyPxz"
+  ],
+  "inputs": [
+    "data\\minimax\\canonical\\single_n2.jsonl",
+    "data\\minimax\\canonical\\single_n3.jsonl",
+    "data\\minimax\\canonical\\single_n4.jsonl",
+    "data\\minimax\\canonical\\single_n5.jsonl",
+    "data\\minimax\\canonical\\single_n6.jsonl",
+    "data\\minimax\\canonical\\single_n7.jsonl",
+    "data\\minimax\\canonical\\single_n8.jsonl"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "format": "tarot-race-continuation-extended-evaluation-summary-v1",
+  "source_model_sha256": "d79ef8e7bef68abf6afede036e79b573e21723897db9cdb8d63044efdc9da9f5",
+  "config": {
+    "seed": 109000,
+    "n": 12,
+    "teacher_pairs": 5,
+    "teacher_max_steps": 1024,
+    "comparison_pairs": 10,
+    "comparison_max_steps": 4096
+  },
+  "continued_vs_progress_greedy": {
+    "games": 10,
+    "continued_wins": 0,
+    "teacher_wins": 10,
+    "truncations": 0,
+    "mean_continued_return": -1.0,
+    "steps": [40, 38, 40, 34, 40, 42, 24, 42, 36, 30]
+  },
+  "continued_vs_robust_two_ply": {
+    "games": 10,
+    "continued_wins": 0,
+    "teacher_wins": 3,
+    "truncations": 7,
+    "mean_continued_return": -0.3,
+    "steps": [1024, 106, 84, 1024, 1024, 1024, 1024, 86, 1024, 1024]
+  },
+  "continued_vs_source": {
+    "games": 20,
+    "continued_wins": 0,
+    "source_wins": 0,
+    "truncations": 20,
+    "mean_continued_return": 0.0,
+    "all_games_reached_step_limit": true,
+    "max_steps": 4096,
+    "scores_in_game_order": [
+      [0, 0], [0, 0], [0, 0], [0, 0], [0, 0],
+      [0, 0], [0, 1], [0, 0], [0, 0], [0, 0],
+      [0, 0], [0, 0], [2, 1], [0, 0], [0, 1],
+      [0, 0], [0, 0], [0, 0], [0, 1], [1, 0]
+    ],
+    "interpretation": "No resolved head-to-head outcomes; do not infer equal strength from truncations."
+  }
+}

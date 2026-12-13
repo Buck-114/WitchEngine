@@ -1,0 +1,7 @@
+opponent,n,board_pairs,games,two_ply_wins,opponent_wins,truncations,two_ply_win_rate_all_games,two_ply_win_rate_decisive_games,mean_two_ply_return,paired_95_ci_low,paired_95_ci_high
+random,12,10,20,20,0,0,1.0,1.0,1.0,1.0,1.0
+memory_heuristic,12,10,20,15,5,0,0.75,0.75,0.5,0.5,0.95
+dual_array_teacher,12,10,20,13,7,0,0.65,0.65,0.3,0.5,0.8
+snapshot_linear_v1,12,10,20,19,0,1,0.95,1.0,0.95,0.85,1.0
+relational_dual_v1,12,10,20,7,11,2,0.35,0.3888888888888889,-0.2,0.15,0.6
+relational_continuation_v2,12,10,20,12,8,0,0.6,0.6,0.2,0.4,0.8

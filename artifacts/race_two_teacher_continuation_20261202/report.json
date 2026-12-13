@@ -1,0 +1,1098 @@
+{
+  "format": "tarot-race-two-teacher-continuation-v1",
+  "config": {
+    "source_dir": "C:\\Users\\33402\\Desktop\\Python\\WitchEngine\\artifacts\\race_two_teacher_training_20261202",
+    "episodes": 256,
+    "seed": 8000,
+    "eval_seed": 108000,
+    "blocks": 8,
+    "epochs_per_block": 5,
+    "teacher_pairs": 5,
+    "comparison_pairs": 10,
+    "n": 12,
+    "max_n": 22,
+    "max_steps": 512,
+    "batch_size": 64,
+    "learning_rate": 0.03,
+    "teachers": [
+      "progress_greedy",
+      "robust_two_ply"
+    ]
+  },
+  "source_model_sha256": "d79ef8e7bef68abf6afede036e79b573e21723897db9cdb8d63044efdc9da9f5",
+  "fresh_collection": {
+    "seed": 8000,
+    "episodes": 256,
+    "train_episode_seeds": [
+      8000,
+      8001,
+      8002,
+      8003,
+      8004,
+      8005,
+      8006,
+      8007,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017,
+      8019,
+      8020,
+      8021,
+      8022,
+      8023,
+      8024,
+      8026,
+      8027,
+      8028,
+      8031,
+      8032,
+      8033,
+      8034,
+      8036,
+      8037,
+      8038,
+      8039,
+      8040,
+      8041,
+      8043,
+      8044,
+      8045,
+      8046,
+      8048,
+      8049,
+      8050,
+      8051,
+      8052,
+      8053,
+      8054,
+      8055,
+      8057,
+      8058,
+      8059,
+      8061,
+      8063,
+      8064,
+      8065,
+      8066,
+      8067,
+      8068,
+      8070,
+      8072,
+      8073,
+      8074,
+      8075,
+      8077,
+      8078,
+      8079,
+      8081,
+      8085,
+      8086,
+      8087,
+      8088,
+      8089,
+      8090,
+      8091,
+      8092,
+      8093,
+      8095,
+      8097,
+      8098,
+      8099,
+      8100,
+      8101,
+      8102,
+      8104,
+      8105,
+      8106,
+      8107,
+      8109,
+      8110,
+      8111,
+      8116,
+      8118,
+      8119,
+      8120,
+      8121,
+      8122,
+      8123,
+      8124,
+      8125,
+      8126,
+      8127,
+      8128,
+      8131,
+      8132,
+      8134,
+      8135,
+      8136,
+      8137,
+      8138,
+      8139,
+      8141,
+      8143,
+      8144,
+      8147,
+      8148,
+      8149,
+      8150,
+      8151,
+      8153,
+      8155,
+      8157,
+      8158,
+      8159,
+      8160,
+      8161,
+      8162,
+      8163,
+      8164,
+      8165,
+      8166,
+      8168,
+      8169,
+      8170,
+      8171,
+      8172,
+      8173,
+      8174,
+      8175,
+      8176,
+      8177,
+      8178,
+      8179,
+      8180,
+      8181,
+      8182,
+      8183,
+      8184,
+      8185,
+      8186,
+      8188,
+      8190,
+      8191,
+      8193,
+      8194,
+      8195,
+      8196,
+      8197,
+      8198,
+      8199,
+      8200,
+      8201,
+      8202,
+      8203,
+      8204,
+      8205,
+      8206,
+      8207,
+      8208,
+      8210,
+      8211,
+      8213,
+      8214,
+      8215,
+      8216,
+      8217,
+      8218,
+      8219,
+      8221,
+      8222,
+      8226,
+      8227,
+      8228,
+      8230,
+      8231,
+      8232,
+      8233,
+      8234,
+      8236,
+      8237,
+      8238,
+      8239,
+      8240,
+      8241,
+      8242,
+      8243,
+      8244,
+      8245,
+      8246,
+      8247,
+      8248,
+      8250,
+      8251,
+      8252,
+      8253,
+      8254
+    ],
+    "validation_episode_seeds": [
+      8015,
+      8018,
+      8025,
+      8029,
+      8030,
+      8035,
+      8042,
+      8047,
+      8056,
+      8060,
+      8062,
+      8069,
+      8071,
+      8076,
+      8080,
+      8082,
+      8083,
+      8084,
+      8094,
+      8096,
+      8103,
+      8108,
+      8112,
+      8113,
+      8114,
+      8115,
+      8117,
+      8129,
+      8130,
+      8133,
+      8140,
+      8142,
+      8145,
+      8146,
+      8152,
+      8154,
+      8156,
+      8167,
+      8187,
+      8189,
+      8192,
+      8209,
+      8212,
+      8220,
+      8223,
+      8224,
+      8225,
+      8229,
+      8235,
+      8249,
+      8255
+    ],
+    "teacher_names": [
+      "progress_greedy",
+      "robust_two_ply"
+    ],
+    "teacher_episode_counts": {
+      "progress_greedy": 256,
+      "robust_two_ply": 256
+    },
+    "teacher_seat_counts": {
+      "progress_greedy": [
+        128,
+        128
+      ],
+      "robust_two_ply": [
+        128,
+        128
+      ]
+    },
+    "teacher_sample_counts": {
+      "train": {
+        "progress_greedy": 3822,
+        "robust_two_ply": 3794
+      },
+      "validation": {
+        "progress_greedy": 978,
+        "robust_two_ply": 952
+      }
+    },
+    "max_n": 22,
+    "feature_version": 1,
+    "encoder_version": "snapshot-v1"
+  },
+  "training": {
+    "initial_validation": {
+      "samples": 1930,
+      "accuracy": 0.06217616580310881,
+      "cross_entropy": 3.01308930488377,
+      "uniform_cross_entropy": 2.9941704628654606
+    },
+    "selected_validation": {
+      "samples": 1930,
+      "accuracy": 0.11606217616580311,
+      "cross_entropy": 2.9061944068071854,
+      "uniform_cross_entropy": 2.9941704628654606
+    },
+    "selected_epochs": 20,
+    "total_epochs_run": 40,
+    "train_samples": 9970,
+    "validation_samples": 1930,
+    "selection_metric": "lowest cross entropy on fresh held-out episodes",
+    "history": [
+      {
+        "block": 0,
+        "epochs_total": 0,
+        "selected": true,
+        "samples": 1930,
+        "accuracy": 0.06217616580310881,
+        "cross_entropy": 3.01308930488377,
+        "uniform_cross_entropy": 2.9941704628654606
+      },
+      {
+        "block": 1,
+        "epochs_total": 5,
+        "selected": true,
+        "train_samples": 9970,
+        "samples": 1930,
+        "accuracy": 0.10466321243523316,
+        "cross_entropy": 2.9282736415987505,
+        "uniform_cross_entropy": 2.9941704628654606
+      },
+      {
+        "block": 2,
+        "epochs_total": 10,
+        "selected": true,
+        "train_samples": 9970,
+        "samples": 1930,
+        "accuracy": 0.11088082901554404,
+        "cross_entropy": 2.912989304780712,
+        "uniform_cross_entropy": 2.9941704628654606
+      },
+      {
+        "block": 3,
+        "epochs_total": 15,
+        "selected": true,
+        "train_samples": 9970,
+        "samples": 1930,
+        "accuracy": 0.11502590673575129,
+        "cross_entropy": 2.909501436610255,
+        "uniform_cross_entropy": 2.9941704628654606
+      },
+      {
+        "block": 4,
+        "epochs_total": 20,
+        "selected": true,
+        "train_samples": 9970,
+        "samples": 1930,
+        "accuracy": 0.11606217616580311,
+        "cross_entropy": 2.9061944068071854,
+        "uniform_cross_entropy": 2.9941704628654606
+      },
+      {
+        "block": 5,
+        "epochs_total": 25,
+        "selected": false,
+        "train_samples": 9970,
+        "samples": 1930,
+        "accuracy": 0.12124352331606218,
+        "cross_entropy": 2.909493639929782,
+        "uniform_cross_entropy": 2.9941704628654606
+      },
+      {
+        "block": 6,
+        "epochs_total": 30,
+        "selected": false,
+        "train_samples": 9970,
+        "samples": 1930,
+        "accuracy": 0.11917098445595854,
+        "cross_entropy": 2.9176051567201697,
+        "uniform_cross_entropy": 2.9941704628654606
+      },
+      {
+        "block": 7,
+        "epochs_total": 35,
+        "selected": false,
+        "train_samples": 9970,
+        "samples": 1930,
+        "accuracy": 0.11191709844559586,
+        "cross_entropy": 2.9236085326056407,
+        "uniform_cross_entropy": 2.9941704628654606
+      },
+      {
+        "block": 8,
+        "epochs_total": 40,
+        "selected": false,
+        "train_samples": 9970,
+        "samples": 1930,
+        "accuracy": 0.10673575129533679,
+        "cross_entropy": 2.9313149624060633,
+        "uniform_cross_entropy": 2.9941704628654606
+      }
+    ]
+  },
+  "evaluation": {
+    "continued_vs_teachers": {
+      "progress_greedy": {
+        "pairs": 5,
+        "games": [
+          {
+            "pair": 0,
+            "board_seed": 108000,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 0,
+            "board_seed": 108000,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 42,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 108001,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 44,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 108001,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 46,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 108002,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 108002,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 108003,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              1,
+              5
+            ],
+            "steps": 44,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 108003,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 46,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 108004,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 20,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 108004,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          }
+        ],
+        "wins": [
+          0,
+          10
+        ],
+        "seat_wins": [
+          5,
+          5
+        ],
+        "truncations": 0,
+        "mean_a_return": -1.0,
+        "config": {
+          "seed": 108000,
+          "n": 12,
+          "max_steps": 512
+        }
+      },
+      "robust_two_ply": {
+        "pairs": 5,
+        "games": [
+          {
+            "pair": 0,
+            "board_seed": 108000,
+            "a_seat": 0,
+            "winner": null,
+            "winner_identity": null,
+            "scores": [
+              0,
+              0
+            ],
+            "steps": 512,
+            "terminated": false,
+            "truncated": true,
+            "a_return": 0.0
+          },
+          {
+            "pair": 0,
+            "board_seed": 108000,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 142,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 108001,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              3,
+              4
+            ],
+            "steps": 112,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 108001,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 114,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 108002,
+            "a_seat": 0,
+            "winner": null,
+            "winner_identity": null,
+            "scores": [
+              0,
+              0
+            ],
+            "steps": 512,
+            "terminated": false,
+            "truncated": true,
+            "a_return": 0.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 108002,
+            "a_seat": 1,
+            "winner": null,
+            "winner_identity": null,
+            "scores": [
+              0,
+              0
+            ],
+            "steps": 512,
+            "terminated": false,
+            "truncated": true,
+            "a_return": 0.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 108003,
+            "a_seat": 0,
+            "winner": null,
+            "winner_identity": null,
+            "scores": [
+              0,
+              0
+            ],
+            "steps": 512,
+            "terminated": false,
+            "truncated": true,
+            "a_return": 0.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 108003,
+            "a_seat": 1,
+            "winner": null,
+            "winner_identity": null,
+            "scores": [
+              0,
+              0
+            ],
+            "steps": 512,
+            "terminated": false,
+            "truncated": true,
+            "a_return": 0.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 108004,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 66,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 108004,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 450,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          }
+        ],
+        "wins": [
+          1,
+          4
+        ],
+        "seat_wins": [
+          4,
+          1
+        ],
+        "truncations": 5,
+        "mean_a_return": -0.3,
+        "config": {
+          "seed": 108000,
+          "n": 12,
+          "max_steps": 512
+        }
+      }
+    },
+    "continued_vs_source": {
+      "pairs": 10,
+      "games": [
+        {
+          "pair": 0,
+          "board_seed": 108000,
+          "a_seat": 0,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 0,
+          "board_seed": 108000,
+          "a_seat": 1,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 1,
+          "board_seed": 108001,
+          "a_seat": 0,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 1,
+          "board_seed": 108001,
+          "a_seat": 1,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 2,
+          "board_seed": 108002,
+          "a_seat": 0,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            1
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 2,
+          "board_seed": 108002,
+          "a_seat": 1,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 3,
+          "board_seed": 108003,
+          "a_seat": 0,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 3,
+          "board_seed": 108003,
+          "a_seat": 1,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 4,
+          "board_seed": 108004,
+          "a_seat": 0,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            1,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 4,
+          "board_seed": 108004,
+          "a_seat": 1,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 5,
+          "board_seed": 108005,
+          "a_seat": 0,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            1,
+            1
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 5,
+          "board_seed": 108005,
+          "a_seat": 1,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            1,
+            1
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 6,
+          "board_seed": 108006,
+          "a_seat": 0,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            2,
+            1
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 6,
+          "board_seed": 108006,
+          "a_seat": 1,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 7,
+          "board_seed": 108007,
+          "a_seat": 0,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            1
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 7,
+          "board_seed": 108007,
+          "a_seat": 1,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 8,
+          "board_seed": 108008,
+          "a_seat": 0,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            1,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 8,
+          "board_seed": 108008,
+          "a_seat": 1,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 9,
+          "board_seed": 108009,
+          "a_seat": 0,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            2
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        },
+        {
+          "pair": 9,
+          "board_seed": 108009,
+          "a_seat": 1,
+          "winner": null,
+          "winner_identity": null,
+          "scores": [
+            0,
+            0
+          ],
+          "steps": 512,
+          "terminated": false,
+          "truncated": true,
+          "a_return": 0.0
+        }
+      ],
+      "wins": [
+        0,
+        0
+      ],
+      "seat_wins": [
+        0,
+        0
+      ],
+      "truncations": 20,
+      "mean_a_return": 0.0,
+      "config": {
+        "seed": 108000,
+        "n": 12,
+        "max_steps": 512
+      }
+    }
+  },
+  "artifacts": {
+    "source_model": "source_student.npz",
+    "new_demonstrations": "new_demonstrations.npz",
+    "training_data": "training_data.npz",
+    "selected_model": "student.npz"
+  }
+}

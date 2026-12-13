@@ -1,0 +1,46 @@
+"""贪心 agent：玩家（player/）与魔女（witch/）对称分目录。"""
+from .player import (
+    FULL_PLAYER_TIERS,
+    FullClearGreedy,
+    HardFullGreedy,
+    MemorySlots,
+    PLAYER_TIERS,
+    PlayerTier,
+    SINGLE_PLAYER_TIERS,
+    SinglePairGreedy,
+    make_curve,
+    make_player,
+    player_tiers,
+    release,
+    touch,
+)
+from .witch import (
+    make_witch,
+    WITCH_DIFFICULTIES,
+    WITCH_DIFFICULTY_BY_NAME,
+    WitchAgent,
+    WitchDifficulty,
+    create_witch_agent,
+)
+
+__all__ = [
+    "FULL_PLAYER_TIERS",
+    "FullClearGreedy",
+    "HardFullGreedy",
+    "make_witch",
+    "MemorySlots",
+    "PLAYER_TIERS",
+    "PlayerTier",
+    "SINGLE_PLAYER_TIERS",
+    "SinglePairGreedy",
+    "WITCH_DIFFICULTIES",
+    "WITCH_DIFFICULTY_BY_NAME",
+    "WitchAgent",
+    "WitchDifficulty",
+    "create_witch_agent",
+    "make_curve",
+    "make_player",
+    "player_tiers",
+    "release",
+    "touch",
+]

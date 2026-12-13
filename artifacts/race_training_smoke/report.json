@@ -1,0 +1,117 @@
+{
+  "collection": {
+    "seed": 222,
+    "episodes": 4,
+    "train_episode_seeds": [
+      222,
+      224,
+      225
+    ],
+    "validation_episode_seeds": [
+      223
+    ],
+    "seat_sample_counts": {
+      "train": [
+        62,
+        44
+      ],
+      "validation": [
+        16,
+        14
+      ]
+    },
+    "max_n": 22,
+    "feature_version": 1,
+    "encoder_version": "snapshot-v1"
+  },
+  "training": {
+    "epochs": 2,
+    "train_samples": 106,
+    "validation_samples": 30,
+    "validation_imitation_accuracy": 0.06666666666666667,
+    "validation_imitation_cross_entropy": 2.464795578106996,
+    "metric_scope": "heldout imitation fit; not win strength"
+  },
+  "evaluation": {
+    "pairs": 2,
+    "games": [
+      {
+        "pair": 0,
+        "board_seed": 226,
+        "a_seat": 0,
+        "winner": 1,
+        "winner_identity": 1,
+        "scores": [
+          0,
+          4
+        ],
+        "steps": 32,
+        "terminated": true,
+        "truncated": false,
+        "a_return": -1.0
+      },
+      {
+        "pair": 0,
+        "board_seed": 226,
+        "a_seat": 1,
+        "winner": 0,
+        "winner_identity": 1,
+        "scores": [
+          4,
+          1
+        ],
+        "steps": 38,
+        "terminated": true,
+        "truncated": false,
+        "a_return": -1.0
+      },
+      {
+        "pair": 1,
+        "board_seed": 227,
+        "a_seat": 0,
+        "winner": 1,
+        "winner_identity": 1,
+        "scores": [
+          1,
+          4
+        ],
+        "steps": 52,
+        "terminated": true,
+        "truncated": false,
+        "a_return": -1.0
+      },
+      {
+        "pair": 1,
+        "board_seed": 227,
+        "a_seat": 1,
+        "winner": 0,
+        "winner_identity": 1,
+        "scores": [
+          4,
+          1
+        ],
+        "steps": 34,
+        "terminated": true,
+        "truncated": false,
+        "a_return": -1.0
+      }
+    ],
+    "wins": [
+      0,
+      4
+    ],
+    "seat_wins": [
+      2,
+      2
+    ],
+    "truncations": 0,
+    "mean_a_return": -1.0,
+    "config": {
+      "seed": 226,
+      "n": 8,
+      "max_steps": 512
+    }
+  },
+  "evaluation_seed": 226,
+  "seed": 222
+}

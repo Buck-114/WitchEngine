@@ -1,0 +1,74 @@
+{
+  "mode": "full",
+  "samples": 8261,
+  "weighting": "equal weight per canonical state; no n balancing",
+  "rank": 11,
+  "least_squares": {
+    "weights": [
+      -0.33978390478827253,
+      -0.0017669782731060124,
+      0.10236889079313344,
+      0.6735554664327851,
+      1.177090530227471,
+      0.7969463295126715,
+      -0.02614789437187691,
+      0.18547045576734747,
+      0.058915738638625086,
+      0.06267746621062131,
+      0.24205996728857995,
+      0.12159320484924281
+    ],
+    "rounded_mse": 0.2864060041157254,
+    "rounded_mae": 0.28616390267522185,
+    "rounded_exact_rate": 0.7139571480450349,
+    "continuous_rmse": 0.48052749299024256,
+    "continuous_r2": 0.9628135320400788,
+    "rounded_r2": 0.9538756172548283
+  },
+  "rounded_tuned": {
+    "objective": "mean_squared_error(floor(Xw+0.5), V); equal weight per input state",
+    "weights": [
+      -0.34403120359812595,
+      0.00010802172689398763,
+      0.10236889079313344,
+      0.6735554664327851,
+      1.1780101322042111,
+      0.795701100872808,
+      -0.03239789437187691,
+      0.17422045576734746,
+      0.08266573863862509,
+      0.06392746621062131,
+      0.24205996728857995,
+      0.12159320484924281
+    ],
+    "passes": 26,
+    "rounded_mse": 0.2749061856918057,
+    "rounded_mae": 0.2746640842513022,
+    "rounded_exact_rate": 0.7254569664689545,
+    "continuous_rmse": 0.4812351746926393,
+    "continuous_r2": 0.9627039209918029,
+    "rounded_r2": 0.95572761064485
+  },
+  "features": [
+    "constant",
+    "R",
+    "D",
+    "P",
+    "U",
+    "caseDxDx",
+    "caseDxPxy",
+    "casePxyDxDy",
+    "caseDxPxyPy",
+    "casePxyPxy",
+    "casePxyPxz"
+  ],
+  "inputs": [
+    "data\\minimax\\canonical\\full_n2.jsonl",
+    "data\\minimax\\canonical\\full_n3.jsonl",
+    "data\\minimax\\canonical\\full_n4.jsonl",
+    "data\\minimax\\canonical\\full_n5.jsonl",
+    "data\\minimax\\canonical\\full_n6.jsonl",
+    "data\\minimax\\canonical\\full_n7.jsonl",
+    "data\\minimax\\canonical\\full_n8.jsonl"
+  ]
+}

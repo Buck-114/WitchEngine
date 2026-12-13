@@ -1,0 +1,2041 @@
+{
+  "format": "tarot-race-two-ply-comparison-v1",
+  "generated_at_utc": "2026-12-02T12:08:55.736550+00:00",
+  "config": {
+    "agent_under_test": "TwoPlyGreedyRacePolicy",
+    "opponents": [
+      "random",
+      "memory_heuristic",
+      "dual_array_teacher",
+      "snapshot_linear_v1",
+      "relational_dual_v1",
+      "relational_continuation_v2"
+    ],
+    "pairs_per_board_size_and_opponent": 10,
+    "eval_ns": [
+      12
+    ],
+    "seed": 120000,
+    "max_steps": 512,
+    "seat_swapped": true,
+    "bootstrap_seed": 24301
+  },
+  "runtime": {
+    "python": "3.13.15",
+    "numpy": "2.5.3"
+  },
+  "source_files": {
+    "two_ply_policy": {
+      "path": "modes/tarot_race/agent/two_ply_greedy.py",
+      "sha256": "47fe56fab6a76c7609390d53d86e023a384e5006e53e2b53cfa9202da5f97c9e"
+    },
+    "evaluation_api": {
+      "path": "modes/tarot_race/training.py",
+      "sha256": "c11ec2f91db7df345065ee57003ce433d3d987173dfa31206c34297f53ef9541"
+    }
+  },
+  "opponent_models": {
+    "snapshot_linear_v1": {
+      "path": "artifacts/race_dual_array_v1/linear.npz",
+      "sha256": "44925b9aa465c0eee42e731a44c93c0be13e19a7056b552dee484ebd5ddfd2a2",
+      "encoder_version": "snapshot-v1",
+      "max_n": 22
+    },
+    "relational_dual_v1": {
+      "path": "artifacts/race_dual_array_v1/relational.npz",
+      "sha256": "5465b53aa05b831b0debaef06ff8a5d08e174858eac864bb4fd2fa14f7287cc7",
+      "encoder_version": "dual-array-v1",
+      "max_n": 22
+    },
+    "relational_continuation_v2": {
+      "path": "artifacts/race_dual_continuation_v2/relational_final.npz",
+      "sha256": "fede5d74ff61755bdb5b7fd7082a5889c262c97912f2b977f72597d09f6c2a8b",
+      "encoder_version": "dual-array-v1",
+      "max_n": 22
+    }
+  },
+  "comparisons": {
+    "12": {
+      "random": {
+        "summary": {
+          "board_pairs": 10,
+          "games": 20,
+          "two_ply_wins": 20,
+          "opponent_wins": 0,
+          "truncations": 0,
+          "two_ply_win_rate_all_games": 1.0,
+          "two_ply_win_rate_decisive_games": 1.0,
+          "mean_two_ply_return": 1.0,
+          "paired_bootstrap_95_interval": [
+            1.0,
+            1.0
+          ],
+          "pair_win_fractions": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "games": [
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 36,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 42,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 28,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 30,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 28,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 30,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 30,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 40,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 20,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 28,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 18,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 24,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 22,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          }
+        ]
+      },
+      "memory_heuristic": {
+        "summary": {
+          "board_pairs": 10,
+          "games": 20,
+          "two_ply_wins": 13,
+          "opponent_wins": 7,
+          "truncations": 0,
+          "two_ply_win_rate_all_games": 0.65,
+          "two_ply_win_rate_decisive_games": 0.65,
+          "mean_two_ply_return": 0.3,
+          "paired_bootstrap_95_interval": [
+            0.45,
+            0.85
+          ],
+          "pair_win_fractions": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            1.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0,
+            1.0
+          ]
+        },
+        "games": [
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 38,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 38,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              5
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 44,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 28,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 52,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 40,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 38,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 54,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 30,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 36,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 36,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 18,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 18,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          }
+        ]
+      },
+      "dual_array_teacher": {
+        "summary": {
+          "board_pairs": 10,
+          "games": 20,
+          "two_ply_wins": 12,
+          "opponent_wins": 8,
+          "truncations": 0,
+          "two_ply_win_rate_all_games": 0.6,
+          "two_ply_win_rate_decisive_games": 0.6,
+          "mean_two_ply_return": 0.2,
+          "paired_bootstrap_95_interval": [
+            0.4,
+            0.8
+          ],
+          "pair_win_fractions": [
+            0.5,
+            0.5,
+            0.0,
+            1.0,
+            0.5,
+            0.5,
+            1.0,
+            0.5,
+            0.5,
+            1.0
+          ]
+        },
+        "games": [
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              2,
+              5
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              3,
+              5
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              1,
+              5
+            ],
+            "steps": 44,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 24,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              3
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              3
+            ],
+            "steps": 30,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 24,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              3
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 42,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 24,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 36,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 22,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              3,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          }
+        ]
+      },
+      "snapshot_linear_v1": {
+        "summary": {
+          "board_pairs": 10,
+          "games": 20,
+          "two_ply_wins": 19,
+          "opponent_wins": 0,
+          "truncations": 1,
+          "two_ply_win_rate_all_games": 0.95,
+          "two_ply_win_rate_decisive_games": 1.0,
+          "mean_two_ply_return": 0.95,
+          "paired_bootstrap_95_interval": [
+            0.85,
+            1.0
+          ],
+          "pair_win_fractions": [
+            1.0,
+            0.5,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "games": [
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 62,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 68,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 38,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 1,
+            "winner": null,
+            "winner_identity": null,
+            "scores": [
+              3,
+              2
+            ],
+            "steps": 512,
+            "terminated": false,
+            "truncated": true,
+            "a_return": 0.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 42,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 28,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 46,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 48,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 42,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 44,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              3
+            ],
+            "steps": 42,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 48,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 30,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 52,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 58,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 60,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              5,
+              1
+            ],
+            "steps": 42,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 42,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 44,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          }
+        ]
+      },
+      "relational_dual_v1": {
+        "summary": {
+          "board_pairs": 10,
+          "games": 20,
+          "two_ply_wins": 8,
+          "opponent_wins": 12,
+          "truncations": 0,
+          "two_ply_win_rate_all_games": 0.4,
+          "two_ply_win_rate_decisive_games": 0.4,
+          "mean_two_ply_return": -0.2,
+          "paired_bootstrap_95_interval": [
+            0.2,
+            0.65
+          ],
+          "pair_win_fractions": [
+            0.0,
+            0.0,
+            0.5,
+            1.0,
+            0.0,
+            0.5,
+            0.5,
+            1.0,
+            0.0,
+            0.5
+          ]
+        },
+        "games": [
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 36,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 38,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 40,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 18,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              3,
+              4
+            ],
+            "steps": 48,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              3,
+              4
+            ],
+            "steps": 48,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              3,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 36,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              3,
+              4
+            ],
+            "steps": 44,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 42,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              3
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 40,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 52,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 42,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          }
+        ]
+      },
+      "relational_continuation_v2": {
+        "summary": {
+          "board_pairs": 10,
+          "games": 20,
+          "two_ply_wins": 11,
+          "opponent_wins": 9,
+          "truncations": 0,
+          "two_ply_win_rate_all_games": 0.55,
+          "two_ply_win_rate_decisive_games": 0.55,
+          "mean_two_ply_return": 0.1,
+          "paired_bootstrap_95_interval": [
+            0.3,
+            0.75
+          ],
+          "pair_win_fractions": [
+            0.5,
+            1.0,
+            0.5,
+            0.5,
+            1.0,
+            1.0,
+            0.0,
+            0.5,
+            0.0,
+            0.5
+          ]
+        },
+        "games": [
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              1,
+              4
+            ],
+            "steps": 28,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 0,
+            "board_seed": 120000,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              0,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              3
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 1,
+            "board_seed": 120001,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 28,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              3
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 2,
+            "board_seed": 120002,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              1
+            ],
+            "steps": 30,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 30,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 3,
+            "board_seed": 120003,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 38,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              2
+            ],
+            "steps": 22,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 4,
+            "board_seed": 120004,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 28,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 22,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 5,
+            "board_seed": 120005,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 32,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 44,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 6,
+            "board_seed": 120006,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              3
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              3,
+              5
+            ],
+            "steps": 44,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 7,
+            "board_seed": 120007,
+            "a_seat": 1,
+            "winner": 1,
+            "winner_identity": 0,
+            "scores": [
+              2,
+              4
+            ],
+            "steps": 36,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 0,
+            "winner": 1,
+            "winner_identity": 1,
+            "scores": [
+              1,
+              5
+            ],
+            "steps": 40,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 8,
+            "board_seed": 120008,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 0,
+            "winner": 0,
+            "winner_identity": 0,
+            "scores": [
+              4,
+              3
+            ],
+            "steps": 26,
+            "terminated": true,
+            "truncated": false,
+            "a_return": 1.0
+          },
+          {
+            "pair": 9,
+            "board_seed": 120009,
+            "a_seat": 1,
+            "winner": 0,
+            "winner_identity": 1,
+            "scores": [
+              4,
+              0
+            ],
+            "steps": 34,
+            "terminated": true,
+            "truncated": false,
+            "a_return": -1.0
+          }
+        ]
+      }
+    }
+  }
+}

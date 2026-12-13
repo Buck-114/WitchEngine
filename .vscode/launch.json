@@ -1,0 +1,46 @@
+﻿{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "跑测试",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/tests/test_core.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "跑 agent 测试",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/tests/test_agents.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "跑调试测试",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/tests/test_debug.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "调试窗口",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "debug.window",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "跑几局（python -m modes.classic.judge）",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "modes.classic.judge",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
+

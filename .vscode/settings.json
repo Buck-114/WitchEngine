@@ -1,0 +1,9 @@
+{
+  "python.analysis.extraPaths": ["${workspaceFolder}"],
+  "python.terminal.activateEnvironment": false,
+  "files.encoding": "utf8",
+  "editor.rulers": [79],
+  "python.testing.pytestEnabled": false,
+  "python.testing.unittestEnabled": false,
+  "java.project.explorer.showNonJavaResources": true
+}

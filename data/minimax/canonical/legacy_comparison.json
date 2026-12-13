@@ -1,0 +1,31 @@
+{
+  "single": {
+    "samples": 4959,
+    "metrics": {
+      "legacy": {
+        "rounded_mse": 0.5569671304698522,
+        "rounded_mae": 0.4674329501915704,
+        "rounded_exact_rate": 0.5684613833434151,
+        "continuous_rmse": 0.6453116384413069,
+        "continuous_r2": 0.28944418550795803,
+        "rounded_r2": 0.04963864537149831
+      },
+      "least_squares": {
+        "rounded_mse": 0.4317402702157689,
+        "rounded_mae": 0.39181286549707567,
+        "rounded_exact_rate": 0.6233111514418219,
+        "continuous_rmse": 0.5801571410210324,
+        "continuous_r2": 0.4256845674736005,
+        "rounded_r2": 0.2633151121435111
+      },
+      "rounded_tuned": {
+        "rounded_mse": 0.4238757814075415,
+        "rounded_mae": 0.39524097600322616,
+        "rounded_exact_rate": 0.616454930429521,
+        "continuous_rmse": 0.5864493464228034,
+        "continuous_r2": 0.4131593152424906,
+        "rounded_r2": 0.27673440715817865
+      }
+    }
+  }
+}

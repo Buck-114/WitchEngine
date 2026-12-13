@@ -1,0 +1,3 @@
+# Optional headless training dependencies; not needed by the game runtime.
+numpy>=1.24,<3
+gymnasium==1.2.3
